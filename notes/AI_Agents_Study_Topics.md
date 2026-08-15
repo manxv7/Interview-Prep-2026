@@ -4,7 +4,14 @@ Standing rule: whatever you learn from YouTube (or paste later) gets expanded in
 
 Curriculum tracked for `notes/AI_Agents_Building_Revision_Notes.pdf`:
 
-1. Agent vs chatbot vs workflow
+0. Agentic AI definition
+1. Workflow vs Agent
+1a. Workflow design patterns
+    - Prompt chaining
+    - Routing
+    - Parallelization
+    - Orchestrator–worker
+    - Evaluator–optimizer
 2. LLM primitives (tokens, context window, temperature, system prompt)
 3. Prompting for agents
 4. Tool / function calling
